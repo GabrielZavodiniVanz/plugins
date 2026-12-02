@@ -55,13 +55,13 @@ void PathManager::Init(HMODULE module) {
   }
 
   m_frameworkDllPath = std::filesystem::path(path);
-  m_basePath = m_frameworkDllPath.parent_path() / "spfAssets";
+  m_basePath = m_frameworkDllPath.parent_path() / "znavAssets";
   std::filesystem::create_directories(m_basePath);
 
   m_configPath = m_basePath / "config";
   std::filesystem::create_directories(m_configPath);
 
-  m_pluginsPath = std::filesystem::path(path).parent_path() / "spfPlugins";
+  m_pluginsPath = std::filesystem::path(path).parent_path() / "znavPlugins";
   std::filesystem::create_directories(m_pluginsPath);
 
   m_logsPath = m_basePath / "logs";

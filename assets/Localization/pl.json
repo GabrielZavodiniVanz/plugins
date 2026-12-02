@@ -17,7 +17,7 @@
     "ko": "Koreański    [한국어]"
   },
   "main_window": {
-    "title": "Główne Okno - SPF Framework",
+    "title": "Główne Okno - znavPlugins",
     "patrons_button_tooltip": "Moi Patroni",
     "update_button_tooltip": "Sprawdź aktualizacje",
     "connect_disabled_tooltip": "Włącz 'connect' w pliku konfiguracyjnym.",
@@ -105,7 +105,7 @@
       "version": "Wersja:"
     },
     "status": {
-      "incompatible": "Wymaga wersji SPF Framework:",
+      "incompatible": "Wymaga wersji znavPlugins:",
       "virt_input_restart_required": "Wymagany restart dla wirtualnych wejść",
       "update_available": "Dostępna nowa wersja {}, szczegóły: "
     }
@@ -314,7 +314,7 @@
       "behavior_toggle": "Przełącz",
       "behavior_hold": "Przytrzymaj",
       "consume_label": "Zasada konsumpcji:",
-      "consume_label_description": "Określa, czy gra otrzyma to naciśnięcie. 'Zawsze' blokuje wejście gry, 'Fokus interfejsu włączony' blokuje tylko gdy okna SPF są otwarte, 'Zarządzane przez wtyczkę' blokuje przez wtyczkę, 'Nigdy' nie blokuje.",
+      "consume_label_description": "Określa, czy gra otrzyma to naciśnięcie. 'Zawsze' blokuje wejście gry, 'Fokus interfejsu włączony' blokuje tylko gdy okna znav są otwarte, 'Zarządzane przez wtyczkę' blokuje przez wtyczkę, 'Nigdy' nie blokuje.",
       "threshold_label": "Próg naciśnięcia (ms):",
       "threshold_label_description": "Jak długo (w milisekundach) klawisz musi być trzymany, aby liczył się jako Długie naciśnięcie.",
       "close_button": "Zamknij",
@@ -1515,7 +1515,7 @@
       "vfs": "VFS"
     },
     "framework": {
-      "version": "Wersja SPF:",
+      "version": "Wersja znav:",
       "build_type": "Typ buildu:",
       "configuration": "Konfiguracja:",
       "loader_path": "Ścieżka ładowania:"
@@ -1568,15 +1568,15 @@
     }
   },
   "welcome_window": {
-    "title": "WITAJ W ŚWIECIE SPF FRAMEWORK!",
+    "title": "WITAJ W ŚWIECIE znavPlugins!",
     "intro_title": "Cześć! Dziękujemy za wybranie naszego frameworka.",
-    "intro_text": "Stworzyliśmy **SPF Framework**, aby wynieść Twoje wrażenia z **Euro Truck Simulator 2** i **American Truck Simulator** na wyższy poziom, a zarządzanie wtyczkami uczynić tak proste, jak to tylko możliwe.",
+    "intro_text": "Stworzyliśmy **znavPlugins**, aby wynieść Twoje wrażenia z **Euro Truck Simulator 2** i **American Truck Simulator** na wyższy poziom, a zarządzanie wtyczkami uczynić tak proste, jak to tylko możliwe.",
     "section1": {
       "title": "Otwieranie menu",
-      "text": "Naciśnij ten klawisz w dowolnym momencie, aby otworzyć panel sterowania SPF."
+      "text": "Naciśnij ten klawisz w dowolnym momencie, aby otworzyć panel sterowania znav."
     },
     "section2": {
-      "title": "Instalacja wtyczek kompatybilnych z spf",
+      "title": "Instalacja wtyczek kompatybilnych z znav",
       "text": "Umieść folder wtyczki z plikiem DLL w folderze poniżej, a następnie aktywuj ją w sekcji <#FFFFFF>**Menedżer wtyczek**</>."
     },
     "section3": {
@@ -1596,7 +1596,7 @@
     "menu_key": "DELETE",
     "open_folder": "Otwórz",
     "update": {
-      "title": "SPF FRAMEWORK JEST AKTUALNY!",
+      "title": "znavPlugins JEST AKTUALNY!",
       "text": "Dziękujemy, że jesteś z nami! Zobacz, co się zmieniło od Twojej ostatniej sesji.",
       "notes_title": "Co nowego?",
       "button": "DALEJ"
@@ -1627,7 +1627,7 @@
   "manual_popup": {
     "title": "FAQ",
     "q1_question": "Jak zainstalować i aktywować wtyczkę?",
-    "q1_answer": "Skopiuj swoją wtyczkę kompatybilną z SPF do katalogu ```{}``` Upewnij się, że plik `.dll` wtyczki znajduje się w katalogu o tej samej nazwie, na przykład `...\\MyPlugin\\MyPlugin.dll`\nFramework automatycznie znajdzie tę wtyczkę i ją załaduje. Wystarczy ją włączyć w zakładce `Menedżer wtyczek`.",
+    "q1_answer": "Skopiuj swoją wtyczkę kompatybilną z znav do katalogu ```{}``` Upewnij się, że plik `.dll` wtyczki znajduje się w katalogu o tej samej nazwie, na przykład `...\\MyPlugin\\MyPlugin.dll`\nFramework automatycznie znajdzie tę wtyczkę i ją załaduje. Wystarczy ją włączyć w zakładce `Menedżer wtyczek`.",
     "q2_question": "Jak stworzyć własną wtyczkę?",
     "q2_answer": "Aby stworzyć wtyczkę, musisz pobrać pakiet plików nagłówkowych `SPF_-_API.h` z sekcji \"Releases\" na naszej stronie [GitHub]({}) i dołączyć go do swojego projektu.",
     "q3_question": "Jak dodać nowe tłumaczenie?",
@@ -1637,7 +1637,7 @@
     "q5_question": "Gdzie są przechowywane ustawienia?",
     "q5_answer": "Ustawienia frameworka znajdują się w ```{}``` Ustawienia wtyczek znajdują się w ich własnych folderach konfiguracyjnych, na przykład: ```{}``` **Zaleca się zmianę ustawień tylko poprzez interfejs w grze.**",
     "q6_question": "Framework lub wtyczka powoduje awarię gry. Co robić?",
-    "q6_answer": " * Sprawdź pliki logów w folderze `\\spfAssets\\logs`.\n * Spróbuj wyłączać wtyczki jedna po drugiej, aby znaleźć źródło problemu.\n * Jeśli problem dotyczy frameworka, utwórz `issue` na naszym [GitHub]({}), szczegółowo opisując problem i załączając plik logu."
+    "q6_answer": " * Sprawdź pliki logów w folderze `\\znavAssets\\logs`.\n * Spróbuj wyłączać wtyczki jedna po drugiej, aby znaleźć źródło problemu.\n * Jeśli problem dotyczy frameworka, utwórz `issue` na naszym [GitHub]({}), szczegółowo opisując problem i załączając plik logu."
   },
   "about_popup": {
     "title": "O nas / Kontakt",
@@ -1656,11 +1656,11 @@
   "legal_popup": {
     "title": "Informacje prawne",
     "license_title": "Licencja",
-    "license_text": "Framework SPF jest dystrybuowany na warunkach licencji Apache 2.0. Pełny tekst licencji można zobaczyć na naszym [GitHub]({}).",
+    "license_text": "Framework znav jest dystrybuowany na warunkach licencji Apache 2.0. Pełny tekst licencji można zobaczyć na naszym [GitHub]({}).",
     "disclaimer_title": "Wyłączenie odpowiedzialności",
-    "disclaimer_text": "Oprogramowanie SPF Framework jest dostarczane 'takie, jakie jest', bez żadnych wyraźnych ani dorozumianych gwarancji. Deweloperzy nie ponoszą odpowiedzialności za jakiekolwiek uszkodzenia plików gry, zapisów, plików konfiguracyjnych ani żadne inne szkody, które mogą wyniknąć z korzystania z tego frameworka.\n\nFramework działa jako menedżer platformy dla wtyczek opracowanych przez autorów zewnętrznych. Nie tworzymy tych wtyczek, nie kontrolujemy ich zawartości ani nie mamy do nich dostępu. Instalując i używając wtyczek firm trzecich, ponosisz wszelkie ryzyko. **Zdecydowanie zalecamy regularne tworzenie kopii zapasowych zapisów i plików konfiguracyjnych.**",
+    "disclaimer_text": "Oprogramowanie znavPlugins jest dostarczane 'takie, jakie jest', bez żadnych wyraźnych ani dorozumianych gwarancji. Deweloperzy nie ponoszą odpowiedzialności za jakiekolwiek uszkodzenia plików gry, zapisów, plików konfiguracyjnych ani żadne inne szkody, które mogą wyniknąć z korzystania z tego frameworka.\n\nFramework działa jako menedżer platformy dla wtyczek opracowanych przez autorów zewnętrznych. Nie tworzymy tych wtyczek, nie kontrolujemy ich zawartości ani nie mamy do nich dostępu. Instalując i używając wtyczek firm trzecich, ponosisz wszelkie ryzyko. **Zdecydowanie zalecamy regularne tworzenie kopii zapasowych zapisów i plików konfiguracyjnych.**",
     "fair_play_title": "Polityka Fair Play",
-    "fair_play_text": "Zdecydowanie potępiamy wszelkie wykorzystywanie narzędzi udostępnianych przez nasz framework w celu uzyskania nieuczciwej przewagi nad innymi graczami. Celem SPF Framework jest wyłącznie ulepszanie i rozszerzanie wrażeń z gry w trybie dla jednego gracza.",
+    "fair_play_text": "Zdecydowanie potępiamy wszelkie wykorzystywanie narzędzi udostępnianych przez nasz framework w celu uzyskania nieuczciwej przewagi nad innymi graczami. Celem znavPlugins jest wyłącznie ulepszanie i rozszerzanie wrażeń z gry w trybie dla jednego gracza.",
     "contact_title": "Kontakt",
     "contact_text": "Jeśli masz jakieś pytania, sugestie lub skargi, skontaktuj się z nami przez [email]({})."
   },

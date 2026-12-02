@@ -17,7 +17,7 @@
     "ko": "Coreano    [한국어]"
   },
   "main_window": {
-    "title": "Finestra Principale - SPF Framework",
+    "title": "Finestra Principale - znavPlugins",
     "patrons_button_tooltip": "I Miei Sostenitori",
     "update_button_tooltip": "Verifica aggiornamenti",
     "connect_disabled_tooltip": "Abilita 'connect' nel file di configurazione.",
@@ -105,7 +105,7 @@
       "version": "Versione:"
     },
     "status": {
-      "incompatible": "Richiede versione SPF Framework:",
+      "incompatible": "Richiede versione znavPlugins:",
       "virt_input_restart_required": "Riavvio richiesto per gli input virtuali",
       "update_available": "Nuova versione {} disponibile, dettagli: "
     }
@@ -314,7 +314,7 @@
       "behavior_toggle": "Attiva/Disattiva",
       "behavior_hold": "Tieni premuto",
       "consume_label": "Politica di Consumo:",
-      "consume_label_description": "Determina se il gioco riceverà questo tasto. 'Sempre' blocca l'input del gioco, 'Focus interfaccia abilitato' blocca solo quando le finestre SPF sono aperte, 'Gestito dal plugin' blocca tramite il plugin, 'Mai' non blocca.",
+      "consume_label_description": "Determina se il gioco riceverà questo tasto. 'Sempre' blocca l'input del gioco, 'Focus interfaccia abilitato' blocca solo quando le finestre znav sono aperte, 'Gestito dal plugin' blocca tramite il plugin, 'Mai' non blocca.",
       "threshold_label": "Soglia di Pressione (ms):",
       "threshold_label_description": "Quanto tempo (in millisecondi) il tasto deve essere tenuto premuto per essere considerato una pressione lunga.",
       "close_button": "Chiudi",
@@ -1515,7 +1515,7 @@
       "vfs": "VFS"
     },
     "framework": {
-      "version": "Versione SPF:",
+      "version": "Versione znav:",
       "build_type": "Tipo di build:",
       "configuration": "Configurazione:",
       "loader_path": "Percorso del caricatore:"
@@ -1568,15 +1568,15 @@
     }
   },
   "welcome_window": {
-    "title": "BENVENUTO NEL MONDO DI SPF FRAMEWORK!",
+    "title": "BENVENUTO NEL MONDO DI znavPlugins!",
     "intro_title": "Ciao! Grazie per aver scelto il nostro framework.",
-    "intro_text": "Abbiamo creato **SPF Framework** per portare la tua esperienza in **Euro Truck Simulator 2** e **American Truck Simulator** ancora più lontano, e per rendere la gestione dei plugin il più semplice possibile.",
+    "intro_text": "Abbiamo creato **znavPlugins** per portare la tua esperienza in **Euro Truck Simulator 2** e **American Truck Simulator** ancora più lontano, e per rendere la gestione dei plugin il più semplice possibile.",
     "section1": {
       "title": "Aprire il menu",
-      "text": "Premi questo tasto in qualsiasi momento per aprire il pannello di controllo di SPF."
+      "text": "Premi questo tasto in qualsiasi momento per aprire il pannello di controllo di znav."
     },
     "section2": {
-      "title": "Installazione di plugin compatibili con SPF",
+      "title": "Installazione di plugin compatibili con znav",
       "text": "Inserisci la cartella del plugin con la DLL nella cartella qui sotto, quindi attivalo nella sezione <#FFFFFF>**Gestione Plugin**</>."
     },
     "section3": {
@@ -1596,7 +1596,7 @@
     "menu_key": "CANC",
     "open_folder": "Apri",
     "update": {
-      "title": "SPF FRAMEWORK È AGGIORNATO!",
+      "title": "znavPlugins È AGGIORNATO!",
       "text": "Grazie per essere ancora con noi! Scopri cosa è cambiato dalla tua ultima sessione.",
       "notes_title": "Novità",
       "button": "CONTINUA"
@@ -1627,7 +1627,7 @@
   "manual_popup": {
     "title": "FAQ",
     "q1_question": "Come installare e attivare un plugin?",
-    "q1_answer": "Copia il tuo plugin compatibile con SPF nella directory ```{}``` Assicurati che il file `.dll` del plugin sia all'interno di una directory con lo stesso nome, ad esempio `...\\MyPlugin\\MyPlugin.dll`\nIl framework troverà e caricherà automaticamente questo plugin. Devi solo abilitarlo nella scheda `Gestore Plugin`.",
+    "q1_answer": "Copia il tuo plugin compatibile con znav nella directory ```{}``` Assicurati che il file `.dll` del plugin sia all'interno di una directory con lo stesso nome, ad esempio `...\\MyPlugin\\MyPlugin.dll`\nIl framework troverà e caricherà automaticamente questo plugin. Devi solo abilitarlo nella scheda `Gestore Plugin`.",
     "q2_question": "Come creare un proprio plugin?",
     "q2_answer": "Per sviluppare un plugin, è necessario scaricare il pacchetto di file di intestazione `SPF_-_API.h` dalla sezione \"Releases\" sulla nostra pagina [GitHub]({}) e includerlo nel tuo progetto.",
     "q3_question": "Come aggiungere una nuova traduzione?",
@@ -1637,7 +1637,7 @@
     "q5_question": "Dove sono memorizzate le impostazioni?",
     "q5_answer": "Le impostazioni del framework si trovano in ```{}``` Le impostazioni dei plugin si trovano nelle loro cartelle di configurazione, ad esempio: ```{}``` **Si consiglia di modificare le impostazioni solo tramite l'interfaccia di gioco.**",
     "q6_question": "Il framework o un plugin sta facendo crashare il gioco. Cosa fare?",
-    "q6_answer": " * Controlla i file di log nella cartella `\\spfAssets\\logs`.\n * Prova a disabilitare i plugin uno per uno per trovare la fonte del problema.\n * Se il problema è con il framework, crea un `issue` sul nostro [GitHub]({}), descrivendo il problema in dettaglio e allegando il file di log."
+    "q6_answer": " * Controlla i file di log nella cartella `\\znavAssets\\logs`.\n * Prova a disabilitare i plugin uno per uno per trovare la fonte del problema.\n * Se il problema è con il framework, crea un `issue` sul nostro [GitHub]({}), descrivendo il problema in dettaglio e allegando il file di log."
   },
   "about_popup": {
     "title": "Chi siamo / Contatti",
@@ -1656,11 +1656,11 @@
   "legal_popup": {
     "title": "Informazioni Legali",
     "license_title": "Licenza",
-    "license_text": "Il Framework SPF è distribuito secondo i termini della Licenza Apache 2.0. Puoi visualizzare il testo completo della licenza sul nostro [GitHub]({}).",
+    "license_text": "Il Framework znav è distribuito secondo i termini della Licenza Apache 2.0. Puoi visualizzare il testo completo della licenza sul nostro [GitHub]({}).",
     "disclaimer_title": "Esclusione di Responsabilità",
-    "disclaimer_text": "Il software SPF Framework è fornito 'così com'è', senza alcuna garanzia espressa o implicita. Gli sviluppatori non sono responsabili per eventuali danni ai file di gioco, salvataggi, file di configurazione o qualsiasi altro danno che possa derivare dall'uso di questo framework.\n\nIl framework agisce come gestore di piattaforma per i plugin sviluppati da autori di terze parti. Non creiamo questi plugin, non controlliamo il loro contenuto e non vi abbiamo accesso. Installando e utilizzando plugin di terze parti, ti assumi tutti i rischi. **Consigliamo vivamente di eseguire regolarmente il backup dei salvataggi e dei file di configurazione.**",
+    "disclaimer_text": "Il software znavPlugins è fornito 'così com'è', senza alcuna garanzia espressa o implicita. Gli sviluppatori non sono responsabili per eventuali danni ai file di gioco, salvataggi, file di configurazione o qualsiasi altro danno che possa derivare dall'uso di questo framework.\n\nIl framework agisce come gestore di piattaforma per i plugin sviluppati da autori di terze parti. Non creiamo questi plugin, non controlliamo il loro contenuto e non vi abbiamo accesso. Installando e utilizzando plugin di terze parti, ti assumi tutti i rischi. **Consigliamo vivamente di eseguire regolarmente il backup dei salvataggi e dei file di configurazione.**",
     "fair_play_title": "Politica di Fair Play",
-    "fair_play_text": "Condanniamo fermamente qualsiasi uso degli strumenti forniti dal nostro framework per ottenere un vantaggio sleale sugli altri giocatori. Lo scopo del Framework SPF è unicamente quello di migliorare ed espandere la tua esperienza di gioco in single-player.",
+    "fair_play_text": "Condanniamo fermamente qualsiasi uso degli strumenti forniti dal nostro framework per ottenere un vantaggio sleale sugli altri giocatori. Lo scopo del Framework znav è unicamente quello di migliorare ed espandere la tua esperienza di gioco in single-player.",
     "contact_title": "Contatti",
     "contact_text": "Se hai domande, suggerimenti o reclami, contattaci via [email]({})."
   },

@@ -145,12 +145,14 @@ void PluginsWindow::RenderContent() {
         }
 
         // --- Info Modal ---
-        if (ImGui::BeginPopupModal(infoTitle.c_str(), NULL, ImGuiWindowFlags_NoResize)) {
-          ImGui::BeginChild("info_scroll_region", Scaled(ImVec2(425, 100)), false, ImGuiWindowFlags_HorizontalScrollbar);
+        if (ImGui::BeginPopupModal(infoTitle.c_str(), NULL, ImGuiWindowFlags_AlwaysAutoResize | ImGuiWindowFlags_NoResize)) {
+          ImGui::Dummy(Scaled(ImVec2(320.0f, 4.0f)));
 
           Typography::Text(TextStyle::Bold().Color(Colors::IOS_LABEL_SECONDARY), "%s", m_locInfoPopupAuthor.c_str());
           ImGui::SameLine();
           Typography::Text(TextStyle::Bold().Color(Colors::IOS_LABEL_PRIMARY), " %s", componentInfo.author.value_or("").c_str());
+
+          ImGui::Spacing();
 
           Typography::Text(TextStyle::Bold().Color(Colors::IOS_LABEL_SECONDARY), "%s", m_locInfoPopupVersion.c_str());
           ImGui::SameLine();
@@ -159,38 +161,7 @@ void PluginsWindow::RenderContent() {
           ImGui::Spacing();
           ImGui::Separator();
           ImGui::Spacing();
-
-          struct SocialLink {
-            const char* icon;
-            std::string url;
-            const char* name;
-            ImVec4 color;
-          };
-          std::vector<SocialLink> links;
-          auto addLink = [&](const std::optional<std::string>& url, const char* icon, const char* name, ImVec4 color) {
-            if (url && !url->empty()) links.push_back({icon, *url, name, color});
-          };
-
-          addLink(componentInfo.websiteUrl, ICON_FA_GLOBE, "Website", Colors::IOS_BLUE);
-          addLink(componentInfo.email, ICON_FA_ENVELOPE, "Email", Colors::IOS_LABEL_SECONDARY);
-          addLink(componentInfo.discordUrl, ICON_FA_DISCORD, "Discord", ImVec4(0.35f, 0.40f, 0.95f, 1.0f));
-          addLink(componentInfo.steamProfileUrl, ICON_FA_STEAM, "Steam", ImVec4(0.40f, 0.60f, 0.80f, 1.0f));
-          addLink(componentInfo.githubUrl, ICON_FA_GITHUB, "GitHub", Colors::IOS_LABEL_PRIMARY);
-          addLink(componentInfo.youtubeUrl, ICON_FA_YOUTUBE, "YouTube", Colors::IOS_RED);
-          addLink(componentInfo.scsForumUrl, ICON_FA_COMMENTS, "SCS Forum", Colors::IOS_TEAL);
-          addLink(componentInfo.patreonUrl, ICON_FA_PATREON, "Patreon", Colors::IOS_ORANGE);
-
-          for (size_t i = 0; i < links.size(); ++i) {
-            if (i > 0) ImGui::SameLine();
-            std::string linkBtnId = "##social_" + std::to_string(i);
-            if (IconButton(linkBtnId.c_str(), links[i].icon, links[i].color, links[i].name, 32.0f)) {
-              ShellExecute(NULL, "open", links[i].url.c_str(), NULL, NULL, SW_SHOWNORMAL);
-            }
-          }
-
-          ImGui::EndChild();
-          ImGui::Separator();
-          if (Button("OK", TextStyle::DefaultButton())) {
+          if (Button("OK", TextStyle::DefaultButton(), Scaled(ImVec2(90.0f, 0.0f)))) {
             ImGui::CloseCurrentPopup();
           }
           ImGui::EndPopup();

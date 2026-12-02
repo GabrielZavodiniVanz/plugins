@@ -17,7 +17,7 @@
     "ko": "Coréen    [한국어]"
   },
   "main_window": {
-    "title": "Fenêtre principale - SPF Framework",
+    "title": "Fenêtre principale - znavPlugins",
     "patrons_button_tooltip": "Mes Patrons",
     "update_button_tooltip": "Vérifier les mises à jour",
     "connect_disabled_tooltip": "Activez 'connect' dans le fichier de configuration.",
@@ -105,7 +105,7 @@
       "version": "Version :"
     },
     "status": {
-      "incompatible": "Nécessite la version SPF Framework :",
+      "incompatible": "Nécessite la version znavPlugins :",
       "virt_input_restart_required": "Redémarrage requis pour les entrées virtuelles",
       "update_available": "Nouvelle version {} disponible, détails : "
     }
@@ -314,7 +314,7 @@
       "behavior_toggle": "Basculer",
       "behavior_hold": "Maintenir",
       "consume_label": "Politique de Consommation :",
-      "consume_label_description": "Détermine si le jeu recevra cette touche. 'Toujours' bloque l'entrée du jeu, 'Focus interface activé' bloque uniquement lorsque les fenêtres SPF sont ouvertes, 'Géré par le plugin' bloque par le plugin, 'Jamais' ne bloque pas.",
+      "consume_label_description": "Détermine si le jeu recevra cette touche. 'Toujours' bloque l'entrée du jeu, 'Focus interface activé' bloque uniquement lorsque les fenêtres znav sont ouvertes, 'Géré par le plugin' bloque par le plugin, 'Jamais' ne bloque pas.",
       "threshold_label": "Seuil de Pression (ms) :",
       "threshold_label_description": "Durée (en millisecondes) pendant laquelle la touche doit être maintenue pour être considérée comme un appui long.",
       "close_button": "Fermer",
@@ -1515,7 +1515,7 @@
       "vfs": "VFS"
     },
     "framework": {
-      "version": "Version SPF :",
+      "version": "Version znav :",
       "build_type": "Type de build :",
       "configuration": "Configuration :",
       "loader_path": "Chemin du loader :"
@@ -1568,15 +1568,15 @@
     }
   },
   "welcome_window": {
-    "title": "BIENVENUE DANS LE MONDE DE SPF FRAMEWORK !",
+    "title": "BIENVENUE DANS LE MONDE DE znavPlugins !",
     "intro_title": "Bonjour ! Merci d'avoir choisi notre framework.",
-    "intro_text": "Nous avons créé **SPF Framework** pour aller encore plus loin dans **Euro Truck Simulator 2** et **American Truck Simulator**, et rendre la gestion des plugins aussi simple que possible.",
+    "intro_text": "Nous avons créé **znavPlugins** pour aller encore plus loin dans **Euro Truck Simulator 2** et **American Truck Simulator**, et rendre la gestion des plugins aussi simple que possible.",
     "section1": {
       "title": "Ouvrir le menu",
-      "text": "Appuyez sur cette touche à tout moment pour ouvrir le panneau de contrôle de SPF."
+      "text": "Appuyez sur cette touche à tout moment pour ouvrir le panneau de contrôle de znav."
     },
     "section2": {
-      "title": "Installation de plugins compatibles SPF",
+      "title": "Installation de plugins compatibles znav",
       "text": "Placez le dossier du plugin avec la DLL dans le dossier ci-dessous, puis activez-le dans la section <#FFFFFF>**Gestionnaire de plugins**</>."
     },
     "section3": {
@@ -1596,7 +1596,7 @@
     "menu_key": "SUPPR",
     "open_folder": "Ouvrir",
     "update": {
-      "title": "SPF FRAMEWORK EST À JOUR !",
+      "title": "znavPlugins EST À JOUR !",
       "text": "Merci de rester avec nous ! Découvrez ce qui a changé depuis votre dernière session.",
       "notes_title": "Quoi de neuf ?",
       "button": "CONTINUER"
@@ -1627,7 +1627,7 @@
   "manual_popup": {
     "title": "FAQ",
     "q1_question": "Comment installer et activer un plugin ?",
-    "q1_answer": "Copiez votre plugin compatible SPF dans le répertoire ```{}``` Assurez-vous que le `.dll` du plugin se trouve dans un répertoire qui correspond à son nom, par exemple `...\\MonPlugin\\MonPlugin.dll`\nLe framework trouvera et chargera automatiquement ce plugin. Il vous suffit de l'activer dans l'onglet `Gestionnaire de plugins`.",
+    "q1_answer": "Copiez votre plugin compatible znav dans le répertoire ```{}``` Assurez-vous que le `.dll` du plugin se trouve dans un répertoire qui correspond à son nom, par exemple `...\\MonPlugin\\MonPlugin.dll`\nLe framework trouvera et chargera automatiquement ce plugin. Il vous suffit de l'activer dans l'onglet `Gestionnaire de plugins`.",
     "q2_question": "Comment créer son propre plugin ?",
     "q2_answer": "Pour développer un plugin, vous devez télécharger le package de fichiers d'en-tête `SPF_-_API.h` depuis la section \"Releases\" de notre page [GitHub]({}) et l'inclure dans votre projet.",
     "q3_question": "Comment ajouter une nouvelle traduction ?",
@@ -1637,7 +1637,7 @@
     "q5_question": "Où sont stockés les paramètres ?",
     "q5_answer": "Les paramètres du framework se trouvent dans ```{}``` Les paramètres des plugins sont dans leurs propres dossiers de configuration, par exemple : ```{}``` **Il est recommandé de ne modifier les paramètres que via l'interface en jeu.**",
     "q6_question": "Le framework ou un plugin fait planter le jeu. Que faire ?",
-    "q6_answer": " * Vérifiez les fichiers journaux dans le dossier `\\spfAssets\\logs`.\\n * Essayez de désactiver les plugins un par un pour trouver la source du problème.\\n * Si le problème vient du framework, veuillez créer un `problème` sur notre [GitHub]({}), en décrivant le problème en détail et en joignant le fichier journal."
+    "q6_answer": " * Vérifiez les fichiers journaux dans le dossier `\\znavAssets\\logs`.\\n * Essayez de désactiver les plugins un par un pour trouver la source du problème.\\n * Si le problème vient du framework, veuillez créer un `problème` sur notre [GitHub]({}), en décrivant le problème en détail et en joignant le fichier journal."
   },
   "about_popup": {
     "title": "À propos de nous / Contacts",
@@ -1656,11 +1656,11 @@
   "legal_popup": {
     "title": "Informations légales",
     "license_title": "Licence",
-    "license_text": "Le framework SPF est distribué sous les termes de la licence Apache 2.0. Vous pouvez consulter le texte complet de la licence sur notre [GitHub]({}).",
+    "license_text": "Le framework znav est distribué sous les termes de la licence Apache 2.0. Vous pouvez consulter le texte complet de la licence sur notre [GitHub]({}).",
     "disclaimer_title": "Exonération de responsabilité",
-    "disclaimer_text": "Le logiciel SPF Framework est fourni 'en l'état', sans aucune garantie expresse ou implicite. Les développeurs ne sont pas responsables des dommages causés aux fichiers de jeu, aux sauvegardes, aux fichiers de configuration ou de tout autre dommage pouvant résulter de l'utilisation de ce framework.\n\nLe framework agit comme un gestionnaire de plateforme pour les plugins développés par des auteurs tiers. Nous ne créons pas ces plugins, ne contrôlons pas leur contenu et n'y avons pas accès. En installant et en utilisant des plugins tiers, vous assumez tous les risques. **Nous recommandons fortement de sauvegarder régulièrement vos sauvegardes et vos fichiers de configuration.**",
+    "disclaimer_text": "Le logiciel znavPlugins est fourni 'en l'état', sans aucune garantie expresse ou implicite. Les développeurs ne sont pas responsables des dommages causés aux fichiers de jeu, aux sauvegardes, aux fichiers de configuration ou de tout autre dommage pouvant résulter de l'utilisation de ce framework.\n\nLe framework agit comme un gestionnaire de plateforme pour les plugins développés par des auteurs tiers. Nous ne créons pas ces plugins, ne contrôlons pas leur contenu et n'y avons pas accès. En installant et en utilisant des plugins tiers, vous assumez tous les risques. **Nous recommandons fortement de sauvegarder régulièrement vos sauvegardes et vos fichiers de configuration.**",
     "fair_play_title": "Politique de fair-play",
-    "fair_play_text": "Nous condamnons strictement toute utilisation des outils fournis par notre framework pour obtenir un avantage déloyal sur les autres joueurs. Le but du framework SPF est uniquement d'améliorer et d'étendre votre expérience de jeu en solo.",
+    "fair_play_text": "Nous condamnons strictement toute utilisation des outils fournis par notre framework pour obtenir un avantage déloyal sur les autres joueurs. Le but du framework znav est uniquement d'améliorer et d'étendre votre expérience de jeu en solo.",
     "contact_title": "Contacts",
     "contact_text": "Si vous avez des questions, des suggestions ou des plaintes, veuillez nous contacter par [e-mail]({})."
   },

@@ -1255,7 +1255,7 @@ void UIManager::NotifyUpdateCheckCompleted(const Events::OnUpdateCheckCompleted&
       if (showNotifications) {
         logger->Info("Showing update notification...");
         std::string versionStr = "v." + e.result.data->latestVersion.full;
-        std::string updateMsg = loc.GetFormatted("framework", "main_window.update_available_notification", "SPF Framework", versionStr);
+        std::string updateMsg = loc.GetFormatted("framework", "main_window.update_available_notification", "znavPlugins", versionStr);
         SPF_Notification_Params params{};
         params.message = updateMsg.c_str();
         params.type = SPF_NOTIFICATION_INFO;

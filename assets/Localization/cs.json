@@ -17,7 +17,7 @@
     "ko": "Korejština    [한국어]"
   },
   "main_window": {
-    "title": "Hlavní okno - SPF Framework",
+    "title": "Hlavní okno - znavPlugins",
     "patrons_button_tooltip": "Moji patroni",
     "update_button_tooltip": "Zkontrolovat aktualizace",
     "connect_disabled_tooltip": "Povolte 'connect' v konfiguračním souboru.",
@@ -105,7 +105,7 @@
       "version": "Verze:"
     },
     "status": {
-      "incompatible": "Vyžaduje verzi SPF Framework:",
+      "incompatible": "Vyžaduje verzi znavPlugins:",
       "virt_input_restart_required": "Pro virtuální vstupy je vyžadován restart",
       "update_available": "Nová verze {} k dispozici, podrobnosti: "
     }
@@ -314,7 +314,7 @@
       "behavior_toggle": "Přepnout",
       "behavior_hold": "Držet",
       "consume_label": "Zásady spotřeby:",
-      "consume_label_description": "Určuje, zda hra obdrží tento stisk klávesy. 'Vždy' blokuje vstup hry, 'Fokus rozhraní povolen' blokuje pouze při otevřených oknech SPF, 'Spravováno pluginem' blokuje plugin, 'Nikdy' neblokuje.",
+      "consume_label_description": "Určuje, zda hra obdrží tento stisk klávesy. 'Vždy' blokuje vstup hry, 'Fokus rozhraní povolen' blokuje pouze při otevřených oknech znav, 'Spravováno pluginem' blokuje plugin, 'Nikdy' neblokuje.",
       "threshold_label": "Prahová hodnota stisku (ms):",
       "threshold_label_description": "Jak dlouho (v milisekundach) musí být klávesa držena, aby se počítala jako Dlouhý stisk.",
       "close_button": "Zavřít",
@@ -1515,7 +1515,7 @@
       "vfs": "VFS"
     },
     "framework": {
-      "version": "Verze SPF:",
+      "version": "Verze znav:",
       "build_type": "Typ buildu:",
       "configuration": "Konfigurace:",
       "loader_path": "Cesta zavaděče:"
@@ -1568,15 +1568,15 @@
     }
   },
   "welcome_window": {
-    "title": "VÍTEJTE VE SVĚTĚ SPF FRAMEWORKU!",
+    "title": "VÍTEJTE VE SVĚTĚ znavPluginsU!",
     "intro_title": "Ahoj! Děkujeme, že jste si vybrali náš framework.",
-    "intro_text": "Vytvořili jsme **SPF Framework**, abychom posunuli váš zážitek z **Euro Truck Simulator 2** a **American Truck Simulator** ještě dál a správu pluginů co nejvíce zjednodušili.",
+    "intro_text": "Vytvořili jsme **znavPlugins**, abychom posunuli váš zážitek z **Euro Truck Simulator 2** a **American Truck Simulator** ještě dál a správu pluginů co nejvíce zjednodušili.",
     "section1": {
       "title": "Otevření nabídky",
-      "text": "Stiskněte tuto klávesu kdykoli a otevře se ovládací panel SPF."
+      "text": "Stiskněte tuto klávesu kdykoli a otevře se ovládací panel znav."
     },
     "section2": {
-      "title": "Instalace pluginů kompatibilních s SPF",
+      "title": "Instalace pluginů kompatibilních s znav",
       "text": "Vložte složku pluginu s DLL do složky níže a poté jej aktivujte v sekci <#FFFFFF>**Správce pluginů**</>."
     },
     "section3": {
@@ -1596,7 +1596,7 @@
     "menu_key": "DELETE",
     "open_folder": "Otevřít",
     "update": {
-      "title": "SPF FRAMEWORK JE AKTUÁLNÍ!",
+      "title": "znavPlugins JE AKTUÁLNÍ!",
       "text": "Děkujeme, že jste s námi! Podívejte se, co se změnilo od vaší poslední relace.",
       "notes_title": "Co je nového?",
       "button": "POKRAČOVAT"
@@ -1627,7 +1627,7 @@
   "manual_popup": {
     "title": "FAQ",
     "q1_question": "Jak nainstalovat a aktivovat plugin?",
-    "q1_answer": "Zkopírujte váš SPF-kompatibilní plugin do adresáře ```{}``` Ujistěte se, že `.dll` soubor pluginu je uvnitř adresáře, který odpovídá jeho názvu, například `...\\MyPlugin\\MyPlugin.dll`\n Framework tento plugin automaticky najde a načte. Stačí ho povolit v záložce `Správce pluginů`.",
+    "q1_answer": "Zkopírujte váš znav-kompatibilní plugin do adresáře ```{}``` Ujistěte se, že `.dll` soubor pluginu je uvnitř adresáře, který odpovídá jeho názvu, například `...\\MyPlugin\\MyPlugin.dll`\n Framework tento plugin automaticky najde a načte. Stačí ho povolit v záložce `Správce pluginů`.",
     "q2_question": "Jak vytvořit vlastní plugin?",
     "q2_answer": "Pro vývoj pluginu si musíte stáhnout balíček hlavičkových souborů `SPF_-_API.h` z sekce \"Releases\" na naší [GitHub]({}) stránce a zahrnout ho do vašeho projektu.",
     "q3_question": "Jak přidat nový překlad?",
@@ -1637,7 +1637,7 @@
     "q5_question": "Kde jsou uložena nastavení?",
     "q5_answer": "Nastavení frameworku se nacházejí v ```{}``` Nastavení pluginů jsou v jejich vlastních konfiguračních složkách, například: ```{}``` **Doporučuje se měnit nastavení pouze prostřednictvím herního rozhraní.**",
     "q6_question": "Framework nebo plugin způsobuje pád hry. Co dělat?",
-    "q6_answer": " * Zkontrolujte logovací soubory ve složce `\\spfAssets\\logs`.\n * Zkuste zakázat pluginy jeden po druhém, abyste našli zdroj problému.\n * Pokud je problém ve frameworku, vytvořte prosím `issue` na našem [GitHub]({}), kde podrobně popíšete problém a přiložíte logovací soubor."
+    "q6_answer": " * Zkontrolujte logovací soubory ve složce `\\znavAssets\\logs`.\n * Zkuste zakázat pluginy jeden po druhém, abyste našli zdroj problému.\n * Pokud je problém ve frameworku, vytvořte prosím `issue` na našem [GitHub]({}), kde podrobně popíšete problém a přiložíte logovací soubor."
   },
   "about_popup": {
     "title": "O nás / Kontakty",
@@ -1656,11 +1656,11 @@
   "legal_popup": {
     "title": "Právní informace",
     "license_title": "Licence",
-    "license_text": "SPF Framework je distribuován pod podmínkami licence Apache 2.0. Plné znění licence si můžete prohlédnout na našem [GitHub]({}).",
+    "license_text": "znavPlugins je distribuován pod podmínkami licence Apache 2.0. Plné znění licence si můžete prohlédnout na našem [GitHub]({}).",
     "disclaimer_title": "Zřeknutí se odpovědnosti",
-    "disclaimer_text": "Software SPF Framework je poskytován 'tak, jak je', bez jakýchkoli výslovných nebo předpokládaných záruk. Vývojáři nenesou odpovědnost za jakékoli poškození herních souborů, uložených pozic, konfiguračních souborů nebo jakékoli jiné škody, které mohou vzniknout použitím tohoto frameworku.\n\n Framework funguje jako platforma pro správu pluginů vyvinutých třetími stranami. Tyto pluginy nevytváříme, nekontrolujeme jejich obsah a nemáme k nim přístup. Instalací a používáním pluginů třetích stran přebíráte veškerá rizika. **Důrazně doporučujeme pravidelně zálohovat své uložené pozice a konfigurační soubory.**",
+    "disclaimer_text": "Software znavPlugins je poskytován 'tak, jak je', bez jakýchkoli výslovných nebo předpokládaných záruk. Vývojáři nenesou odpovědnost za jakékoli poškození herních souborů, uložených pozic, konfiguračních souborů nebo jakékoli jiné škody, které mohou vzniknout použitím tohoto frameworku.\n\n Framework funguje jako platforma pro správu pluginů vyvinutých třetími stranami. Tyto pluginy nevytváříme, nekontrolujeme jejich obsah a nemáme k nim přístup. Instalací a používáním pluginů třetích stran přebíráte veškerá rizika. **Důrazně doporučujeme pravidelně zálohovat své uložené pozice a konfigurační soubory.**",
     "fair_play_title": "Zásady fair play",
-    "fair_play_text": "Přísně odsuzujeme jakékoli použití nástrojů poskytovaných naším frameworkem k získání nespravedlivé výhody nad ostatními hráči. Účelem SPF Framework je pouze vylepšit a rozšířit váš zážitek z hraní pro jednoho hráče.",
+    "fair_play_text": "Přísně odsuzujeme jakékoli použití nástrojů poskytovaných naším frameworkem k získání nespravedlivé výhody nad ostatními hráči. Účelem znavPlugins je pouze vylepšit a rozšířit váš zážitek z hraní pro jednoho hráče.",
     "contact_title": "Kontakty",
     "contact_text": "Pokud máte jakékoli dotazy, návrhy nebo stížnosti, kontaktujte nás prosím prostřednictvím [e-mailu]({})."
   },

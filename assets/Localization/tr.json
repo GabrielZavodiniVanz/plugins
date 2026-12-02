@@ -17,7 +17,7 @@
     "ko": "Korece    [한국어]"
   },
   "main_window": {
-    "title": "Ana Pencere - SPF Framework",
+    "title": "Ana Pencere - znavPlugins",
     "patrons_button_tooltip": "Destekçilerim",
     "update_button_tooltip": "Güncellemeleri kontrol et",
     "connect_disabled_tooltip": "Yapılandırma dosyasında 'connect' özelliğini etkinleştirin.",
@@ -105,7 +105,7 @@
       "version": "Sürüm:"
     },
     "status": {
-      "incompatible": "Oyun sürümü SPF Framework:",
+      "incompatible": "Oyun sürümü znavPlugins:",
       "virt_input_restart_required": "Sanal girişler için yeniden başlatma gerekli",
       "update_available": "Yeni sürüm {} mevcut, detaylar: "
     }
@@ -314,7 +314,7 @@
       "behavior_toggle": "Aç/Kapa",
       "behavior_hold": "Basılı Tut",
       "consume_label": "Tüketim Politikası:",
-      "consume_label_description": "Oyunun bu tuş vuruşunu alıp almayacağını belirler. 'Her Zaman' oyun girişini engeller, 'Arayüz odağı etkin' yalnızca SPF pencereleri açıkken engeller, 'Eklenti kontrollü' eklenti tarafından engellenir, 'Asla' engellemez.",
+      "consume_label_description": "Oyunun bu tuş vuruşunu alıp almayacağını belirler. 'Her Zaman' oyun girişini engeller, 'Arayüz odağı etkin' yalnızca znav pencereleri açıkken engeller, 'Eklenti kontrollü' eklenti tarafından engellenir, 'Asla' engellemez.",
       "threshold_label": "Basım Eşiği (ms):",
       "threshold_label_description": "Tuşun Uzun Basım sayılması için ne kadar süre (milisaniye cinsinden) basılı tutulması gerektiği.",
       "close_button": "Kapat",
@@ -1515,7 +1515,7 @@
       "vfs": "VFS"
     },
     "framework": {
-      "version": "SPF Sürümü:",
+      "version": "znav Sürümü:",
       "build_type": "Yapı Türü:",
       "configuration": "Yapılandırma:",
       "loader_path": "Yükleyici Yolu:"
@@ -1568,15 +1568,15 @@
     }
   },
   "welcome_window": {
-    "title": "SPF FRAMEWORK DÜNYASINA HOŞ GELDİNİZ!",
+    "title": "znavPlugins DÜNYASINA HOŞ GELDİNİZ!",
     "intro_title": "Merhaba! Framework'ümüzü seçtiğiniz için teşekkürler.",
-    "intro_text": "**SPF Framework**'ü, **Euro Truck Simulator 2** ve **American Truck Simulator** deneyiminizi bir üst seviyeye taşımak ve eklenti yönetimini olabildiğince kolaylaştırmak için geliştirdik.",
+    "intro_text": "**znavPlugins**'ü, **Euro Truck Simulator 2** ve **American Truck Simulator** deneyiminizi bir üst seviyeye taşımak ve eklenti yönetimini olabildiğince kolaylaştırmak için geliştirdik.",
     "section1": {
       "title": "Menüyü açma",
-      "text": "SPF kontrol panelini açmak için istediğiniz zaman bu tuşa basın."
+      "text": "znav kontrol panelini açmak için istediğiniz zaman bu tuşa basın."
     },
     "section2": {
-      "title": "SPF uyumlu eklentilerin kurulumu",
+      "title": "znav uyumlu eklentilerin kurulumu",
       "text": "Eklenti klasörünü DLL ile birlikte aşağıdaki klasöre yerleştirin, ardından <#FFFFFF>**Eklenti Yöneticisi**</> bölümünden etkinleştirin."
     },
     "section3": {
@@ -1596,7 +1596,7 @@
     "menu_key": "DELETE",
     "open_folder": "Aç",
     "update": {
-      "title": "SPF FRAMEWORK GÜNCEL!",
+      "title": "znavPlugins GÜNCEL!",
       "text": "Bizimle kaldığın için teşekkürler! Son oturumundan bu yana nelerin değiştiğine göz at.",
       "notes_title": "Neler yeni?",
       "button": "DEVAM ET"
@@ -1627,7 +1627,7 @@
   "manual_popup": {
     "title": "SSS",
     "q1_question": "Eklenti nasıl kurulur ve etkinleştirilir?",
-    "q1_answer": "SPF uyumlu eklentinizi ```{}``` dizinine kopyalayın. Eklentinin `.dll` dosyasının adıyla eşleşen bir dizin içinde olduğundan emin olun, örneğin `...\\MyPlugin\\MyPlugin.dll`\nÇatı, bu eklentiyi otomatik olarak bulacak ve yükleyecektir. Sadece `Eklenti Yöneticisi` sekmesinde etkinleştirmeniz yeterlidir.",
+    "q1_answer": "znav uyumlu eklentinizi ```{}``` dizinine kopyalayın. Eklentinin `.dll` dosyasının adıyla eşleşen bir dizin içinde olduğundan emin olun, örneğin `...\\MyPlugin\\MyPlugin.dll`\nÇatı, bu eklentiyi otomatik olarak bulacak ve yükleyecektir. Sadece `Eklenti Yöneticisi` sekmesinde etkinleştirmeniz yeterlidir.",
     "q2_question": "Kendi eklentinizi nasıl oluşturursunuz?",
     "q2_answer": "Bir eklenti geliştirmek için, `SPF_-_API.h` başlık dosyası paketini [GitHub]({}) sayfamızdaki \"Releases\" bölümünden indirmeniz ve projenize dahil etmeniz gerekir.",
     "q3_question": "Yeni bir çeviri nasıl eklenir?",
@@ -1637,7 +1637,7 @@
     "q5_question": "Ayarlar nerede saklanır?",
     "q5_answer": "Çatı ayarları ```{}``` konumunda bulunur. Eklenti ayarları kendi yapılandırma klasörlerinde bulunur, örneğin: ```{}``` **Ayarları yalnızca oyun içi arayüz aracılığıyla değiştirmeniz önerilir.**",
     "q6_question": "Çatı veya bir eklenti oyunu çökertiyor. Ne yapmalıyım?",
-    "q6_answer": " * `\\spfAssets\\logs` klasöründeki günlük dosyalarını kontrol edin.\n * Sorunun kaynağını bulmak için eklentileri tek tek devre dışı bırakmayı deneyin.\n * Sorun çatıdaysa, lütfen [GitHub]({}) sayfamızda sorunu ayrıntılı olarak açıklayan ve günlük dosyasını ekleyen bir `issue` oluşturun."
+    "q6_answer": " * `\\znavAssets\\logs` klasöründeki günlük dosyalarını kontrol edin.\n * Sorunun kaynağını bulmak için eklentileri tek tek devre dışı bırakmayı deneyin.\n * Sorun çatıdaysa, lütfen [GitHub]({}) sayfamızda sorunu ayrıntılı olarak açıklayan ve günlük dosyasını ekleyen bir `issue` oluşturun."
   },
   "about_popup": {
     "title": "Hakkımızda / İletişim",
@@ -1656,11 +1656,11 @@
   "legal_popup": {
     "title": "Yasal Bilgiler",
     "license_title": "Lisans",
-    "license_text": "SPF Çatısı, Apache 2.0 Lisansı koşulları altında dağıtılır. Tam lisans metnini [GitHub]({}) sayfamızda görüntüleyebilirsiniz.",
+    "license_text": "znav Çatısı, Apache 2.0 Lisansı koşulları altında dağıtılır. Tam lisans metnini [GitHub]({}) sayfamızda görüntüleyebilirsiniz.",
     "disclaimer_title": "Sorumluluk Reddi",
-    "disclaimer_text": "SPF Çatısı yazılımı, açık veya zımni hiçbir garanti olmaksızın 'olduğu gibi' sağlanır. Geliştiriciler, oyun dosyalarına, kayıtlara, yapılandırma dosyalarına veya bu çatının kullanımından kaynaklanabilecek diğer herhangi bir zarardan sorumlu değildir.\\n\\nÇatı, üçüncü taraf yazarlar tarafından geliştirilen eklentiler için bir platform yöneticisi görevi görür. Bu eklentileri biz oluşturmayız, içeriklerini kontrol etmeyiz veya bunlara erişimimiz yoktur. Üçüncü taraf eklentileri kurarak ve kullanarak tüm riskleri üstlenirsiniz. **Kayıtlarınızı ve yapılandırma dosyalarınızı düzenli olarak yedeklemenizi şiddetle tavsiye ederiz.**",
+    "disclaimer_text": "znav Çatısı yazılımı, açık veya zımni hiçbir garanti olmaksızın 'olduğu gibi' sağlanır. Geliştiriciler, oyun dosyalarına, kayıtlara, yapılandırma dosyalarına veya bu çatının kullanımından kaynaklanabilecek diğer herhangi bir zarardan sorumlu değildir.\\n\\nÇatı, üçüncü taraf yazarlar tarafından geliştirilen eklentiler için bir platform yöneticisi görevi görür. Bu eklentileri biz oluşturmayız, içeriklerini kontrol etmeyiz veya bunlara erişimimiz yoktur. Üçüncü taraf eklentileri kurarak ve kullanarak tüm riskleri üstlenirsiniz. **Kayıtlarınızı ve yapılandırma dosyalarınızı düzenli olarak yedeklemenizi şiddetle tavsiye ederiz.**",
     "fair_play_title": "Adil Oyun Politikası",
-    "fair_play_text": "Çatımız tarafından sağlanan araçların, diğer oyunculara karşı haksız avantaj elde etmek amacıyla kullanılmasını şiddetle kınıyoruz. SPF Çatısı'nın amacı yalnızca tek oyunculu oyun deneyiminizi geliştirmek ve genişletmektir.",
+    "fair_play_text": "Çatımız tarafından sağlanan araçların, diğer oyunculara karşı haksız avantaj elde etmek amacıyla kullanılmasını şiddetle kınıyoruz. znav Çatısı'nın amacı yalnızca tek oyunculu oyun deneyiminizi geliştirmek ve genişletmektir.",
     "contact_title": "İletişim",
     "contact_text": "Herhangi bir sorunuz, öneriniz veya şikayetiniz varsa, lütfen [e-posta]({}) aracılığıyla bizimle iletişime geçin."
   },

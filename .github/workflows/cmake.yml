@@ -1,4 +1,4 @@
-name: Build znavPlugins (Windows x64)
+name: Build znavPlugins (Windows x64 + Setup EXE)
 
 on:
   push:
@@ -29,11 +29,35 @@ jobs:
     - name: Build znavPlugins (Release)
       run: cmake --build "${{ github.workspace }}/build" --config Release --target SPF --parallel
 
-    - name: Verify staged artifacts
+    - name: Build Standalone znavPlugins-Setup.exe
       shell: pwsh
-      run: Get-ChildItem -Path "${{ github.workspace }}/dist/plugins" -Recurse | Select-Object FullName, Length
+      run: |
+        $ProgressPreference = 'SilentlyContinue'
+        $payloadZip = "${{ github.workspace }}/dist/payload.zip"
+        Compress-Archive -Path "${{ github.workspace }}/dist/plugins/*" -DestinationPath $payloadZip -CompressionLevel Optimal
+        $csc = "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+        $wpf = "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\WPF"
+        & $csc /nologo /target:winexe /optimize+ `
+          /out:"${{ github.workspace }}/dist/znavPlugins-Setup.exe" `
+          /resource:"$payloadZip,payload.zip" `
+          /r:"$wpf\PresentationFramework.dll" `
+          /r:"$wpf\PresentationCore.dll" `
+          /r:"$wpf\WindowsBase.dll" `
+          /r:System.Xaml.dll `
+          /r:System.Windows.Forms.dll `
+          /r:System.IO.Compression.dll `
+          /r:System.IO.Compression.FileSystem.dll `
+          "${{ github.workspace }}/tools/installer/ZnavSetup.cs"
+        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-    - name: Upload znavPlugins Artifact
+    - name: Upload znavPlugins-Setup.exe Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: znavPlugins-Setup-EXE
+        path: ${{ github.workspace }}/dist/znavPlugins-Setup.exe
+        retention-days: 30
+
+    - name: Upload Raw Files Artifact
       uses: actions/upload-artifact@v4
       with:
         name: znavPlugins-ETS2-win_x64

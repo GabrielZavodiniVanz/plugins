@@ -17,7 +17,7 @@
     "ko": "韓国語    [한국어]"
   },
   "main_window": {
-    "title": "メインウィンドウ - SPF Framework",
+    "title": "メインウィンドウ - znavPlugins",
     "patrons_button_tooltip": "私のパトロン",
     "update_button_tooltip": "アップデートを確認",
     "connect_disabled_tooltip": "設定ファイルで 'connect' を有効にしてください。",
@@ -1568,12 +1568,12 @@
     }
   },
   "welcome_window": {
-    "title": "SPF FRAMEWORK の世界へようこそ！",
+    "title": "znavPlugins の世界へようこそ！",
     "intro_title": "こんにちは！当フレームワークを選んでいただきありがとうございます。",
-    "intro_text": "**SPF Framework** は、**Euro Truck Simulator 2** と **American Truck Simulator** の体験をさらに広げ、プラグインの管理をできるだけ簡単にするために作られました。",
+    "intro_text": "**znavPlugins** は、**Euro Truck Simulator 2** と **American Truck Simulator** の体験をさらに広げ、プラグインの管理をできるだけ簡単にするために作られました。",
     "section1": {
       "title": "メニューを開く",
-      "text": "このキーを押すと、いつでも SPF のコントロールパネルを開けます。"
+      "text": "このキーを押すと、いつでも znav のコントロールパネルを開けます。"
     },
     "section2": {
       "title": "SPF対応プラグインのインストール",
@@ -1596,7 +1596,7 @@
     "menu_key": "DELETE",
     "open_folder": "開く",
     "update": {
-      "title": "SPF FRAMEWORK は最新です！",
+      "title": "znavPlugins は最新です！",
       "text": "いつもご利用ありがとうございます！前回のセッションからの変更点をご確認ください。",
       "notes_title": "新機能",
       "button": "続ける"
@@ -1637,7 +1637,7 @@
     "q5_question": "設定はどこに保存されますか？",
     "q5_answer": "フレームワークの設定は ```{}``` にあります。プラグインの設定は独自の構成フォルダー（例： ```{}```）にあります。**設定はゲーム内インターフェースからのみ変更することをお勧めします。**",
     "q6_question": "フレームワークまたはプラグインがゲームをクラッシュさせます。どうすればよいですか？",
-    "q6_answer": " * `\\spfAssets\\logs` フォルダのログファイルを確認してください。\n * 問題の原因を見つけるために、プラグインを1つずつ無効にしてみてください。\n * フレームワークに問題がある場合は、問題の詳細を記述し、ログファイルを添付して、当社の [GitHub]({}) で `issue` を作成してください。"
+    "q6_answer": " * `\\znavAssets\\logs` フォルダのログファイルを確認してください。\n * 問題の原因を見つけるために、プラグインを1つずつ無効にしてみてください。\n * フレームワークに問題がある場合は、問題の詳細を記述し、ログファイルを添付して、当社の [GitHub]({}) で `issue` を作成してください。"
   },
   "about_popup": {
     "title": "私たちについて / 連絡先",

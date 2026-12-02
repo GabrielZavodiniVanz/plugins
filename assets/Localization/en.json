@@ -105,7 +105,7 @@
       "version": "Version:"
     },
     "status": {
-      "incompatible": "Requires SPF Framework version:",
+      "incompatible": "Requires znavPlugins version:",
       "virt_input_restart_required": "Restart required for virtual inputs",
       "update_available": "New version {} available, details: "
     }
@@ -314,7 +314,7 @@
       "behavior_toggle": "Toggle",
       "behavior_hold": "Hold",
       "consume_label": "Consume Policy:",
-      "consume_label_description": "Determines whether the game will receive this keystroke. 'Always' blocks game input, 'Interface focus enabled' blocks only when SPF windows are open, 'Plugin controlled' blocks by plugin, 'Never' does not block.",
+      "consume_label_description": "Determines whether the game will receive this keystroke. 'Always' blocks game input, 'Interface focus enabled' blocks only when znav windows are open, 'Plugin controlled' blocks by plugin, 'Never' does not block.",
       "threshold_label": "Press Threshold (ms):",
       "threshold_label_description": "How long (in milliseconds) the key must be held to count as a Long Press.",
       "close_button": "Close",
@@ -1515,7 +1515,7 @@
       "vfs": "VFS"
     },
     "framework": {
-      "version": "SPF Version:",
+      "version": "znav Version:",
       "build_type": "Build Type:",
       "configuration": "Configuration:",
       "loader_path": "Loader Path:"
@@ -1568,15 +1568,15 @@
     }
   },
   "welcome_window": {
-    "title": "WELCOME TO THE WORLD OF SPF FRAMEWORK!",
+    "title": "WELCOME TO THE WORLD OF znavPlugins!",
     "intro_title": "Hello! Thank you for choosing our framework.",
-    "intro_text": "We built **SPF Framework** to take your **Euro Truck Simulator 2** and **American Truck Simulator** experience further, and to make plugin management as easy as it gets.",
+    "intro_text": "We built **znavPlugins** to take your **Euro Truck Simulator 2** and **American Truck Simulator** experience further, and to make plugin management as easy as it gets.",
     "section1": {
       "title": "Opening the menu",
-      "text": "Press this key anytime to open the SPF control panel."
+      "text": "Press this key anytime to open the znav control panel."
     },
     "section2": {
-      "title": "Installing SPF-compatible plugins",
+      "title": "Installing znav-compatible plugins",
       "text": "Place the plugin folder with the DLL in the folder below, then activate it in the <#FFFFFF>**Plugin Manager**</> section."
     },
     "section3": {
@@ -1596,7 +1596,7 @@
     "menu_key": "DELETE",
     "open_folder": "Open",
     "update": {
-      "title": "SPF FRAMEWORK IS UP TO DATE!",
+      "title": "znavPlugins IS UP TO DATE!",
       "text": "Thanks for sticking with us! See what has changed since your last session.",
       "notes_title": "What's new?",
       "button": "CONTINUE"
@@ -1627,7 +1627,7 @@
   "manual_popup": {
     "title": "FAQ",
     "q1_question": "How to install and activate a plugin?",
-    "q1_answer": "Copy your SPF-compatible plugin into the directory ```{}``` Make sure the plugin's `.dll` is inside a directory that matches its name, for example `...\\MyPlugin\\MyPlugin.dll`\nThe framework will automatically find this plugin and load it. You just need to enable it in the `Plugin Manager` tab.",
+    "q1_answer": "Copy your znav-compatible plugin into the directory ```{}``` Make sure the plugin's `.dll` is inside a directory that matches its name, for example `...\\MyPlugin\\MyPlugin.dll`\nThe framework will automatically find this plugin and load it. You just need to enable it in the `Plugin Manager` tab.",
     "q2_question": "How to create your own plugin?",
     "q2_answer": "To develop a plugin, you need to download the header file package `SPF_-_API.h` from the \"Releases\" section on our [GitHub]({}) page and include it in your project.",
     "q3_question": "How to add a new translation?",
@@ -1637,7 +1637,7 @@
     "q5_question": "Where are the settings stored?",
     "q5_answer": "Framework settings are located in ```{}``` Plugin settings are in their own configuration folders, for example: ```{}``` **It is recommended to change settings only through the in-game interface.**",
     "q6_question": "The framework or a plugin is crashing the game. What to do?",
-    "q6_answer": " * Check the log files in the `\\spfAssets\\logs` folder.\n * Try disabling plugins one by one to find the source of the problem.\n * If the problem is with the framework, please create an `issue` on our [GitHub]({}), describing the problem in detail and attaching the log file."
+    "q6_answer": " * Check the log files in the `\\znavAssets\\logs` folder.\n * Try disabling plugins one by one to find the source of the problem.\n * If the problem is with the framework, please create an `issue` on our [GitHub]({}), describing the problem in detail and attaching the log file."
   },
   "about_popup": {
     "title": "About Us / Contacts",
@@ -1656,11 +1656,11 @@
   "legal_popup": {
     "title": "Legal Information",
     "license_title": "License",
-    "license_text": "The SPF Framework is distributed under the terms of the Apache 2.0 License. You can view the full license text on our [GitHub]({}).",
+    "license_text": "The znavPlugins is distributed under the terms of the Apache 2.0 License. You can view the full license text on our [GitHub]({}).",
     "disclaimer_title": "Disclaimer of Liability",
-    "disclaimer_text": "The SPF Framework software is provided 'as is', without any express or implied warranties. The developers are not liable for any damage to game files, saves, configuration files, or any other damages that may arise from the use of this framework.\n\nThe framework acts as a platform manager for plugins developed by third-party authors. We do not create these plugins, control their content, or have access to them. By installing and using third-party plugins, you assume all risks. **We strongly recommend regularly backing up your saves and configuration files.**",
+    "disclaimer_text": "The znavPlugins software is provided 'as is', without any express or implied warranties. The developers are not liable for any damage to game files, saves, configuration files, or any other damages that may arise from the use of this framework.\n\nThe framework acts as a platform manager for plugins developed by third-party authors. We do not create these plugins, control their content, or have access to them. By installing and using third-party plugins, you assume all risks. **We strongly recommend regularly backing up your saves and configuration files.**",
     "fair_play_title": "Fair Play Policy",
-    "fair_play_text": "We strictly condemn any use of the tools provided by our framework to gain an unfair advantage over other players. The purpose of the SPF Framework is solely to enhance and expand your single-player gaming experience.",
+    "fair_play_text": "We strictly condemn any use of the tools provided by our framework to gain an unfair advantage over other players. The purpose of the znavPlugins is solely to enhance and expand your single-player gaming experience.",
     "contact_title": "Contacts",
     "contact_text": "If you have any questions, suggestions, or complaints, please contact us via [email]({})."
   },

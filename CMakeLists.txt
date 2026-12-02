@@ -222,8 +222,8 @@ set(SPF_PLATFORM_SOURCES)
 if(WIN32 OR MINGW)
     set(RC_COMPANY "znavPlugins")
     set(RC_DESCRIPTION "${PROJECT_DISPLAY_NAME} - Core Library")
-    set(RC_INTERNAL_NAME "spf-framework.dll")
-    set(RC_FILENAME "spf-framework.dll")
+    set(RC_INTERNAL_NAME "znav-framework.dll")
+    set(RC_FILENAME "znav-framework.dll")
     set(RC_PRODUCT "${PROJECT_DISPLAY_NAME}")
     configure_file(version.rc.in version.rc @ONLY)
     list(APPEND SPF_PLATFORM_SOURCES
@@ -410,7 +410,7 @@ add_library(SPF SHARED
     "src/Input/SCS/VirtualDevice.cpp"
 )
 # --- Target Properties ---
-set_target_properties(SPF PROPERTIES OUTPUT_NAME "spf-framework")
+set_target_properties(SPF PROPERTIES OUTPUT_NAME "znav-framework")
 if(MINGW)
     set_target_properties(SPF PROPERTIES PREFIX "")
 endif()
@@ -588,10 +588,10 @@ message(STATUS "  [Installer] ${INSTALLER_STAGE_DIR}")
 if(INSTALLER_STAGE_DIR AND EXISTS "${INSTALLER_STAGE_DIR}")
     message(STATUS "           ✅ staged successfully")
     add_custom_command(TARGET SPF POST_BUILD
-        COMMAND ${CMAKE_COMMAND} -E make_directory "${INSTALLER_STAGE_DIR}/spfAssets/localization"
-        COMMAND ${CMAKE_COMMAND} -E make_directory "${INSTALLER_STAGE_DIR}/spfPlugins"
+        COMMAND ${CMAKE_COMMAND} -E make_directory "${INSTALLER_STAGE_DIR}/znavAssets/localization"
+        COMMAND ${CMAKE_COMMAND} -E make_directory "${INSTALLER_STAGE_DIR}/znavPlugins"
         COMMAND ${CMAKE_COMMAND} -E copy_if_different "$<TARGET_FILE:SPF>" "${INSTALLER_STAGE_DIR}"
-        COMMAND ${CMAKE_COMMAND} -E copy_directory "${CMAKE_CURRENT_SOURCE_DIR}/assets/Localization" "${INSTALLER_STAGE_DIR}/spfAssets/localization"
+        COMMAND ${CMAKE_COMMAND} -E copy_directory "${CMAKE_CURRENT_SOURCE_DIR}/assets/Localization" "${INSTALLER_STAGE_DIR}/znavAssets/localization"
         COMMENT "Staging files for installer at ${INSTALLER_STAGE_DIR}"
     )
     add_custom_command(TARGET SPF POST_BUILD

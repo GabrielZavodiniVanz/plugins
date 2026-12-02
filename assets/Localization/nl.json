@@ -17,7 +17,7 @@
     "ko": "Koreaans    [한국어]"
   },
   "main_window": {
-    "title": "Hoofdvenster - SPF Framework",
+    "title": "Hoofdvenster - znavPlugins",
     "patrons_button_tooltip": "Mijn Patrons",
     "update_button_tooltip": "Controleren op updates",
     "connect_disabled_tooltip": "Schakel 'connect' in het configuratiebestand in.",
@@ -105,7 +105,7 @@
       "version": "Versie:"
     },
     "status": {
-      "incompatible": "Vereist SPF Framework:",
+      "incompatible": "Vereist znavPlugins:",
       "virt_input_restart_required": "Opnieuw opstarten vereist voor virtuele invoer",
       "update_available": "Nieuwe versie {} beschikbaar, details: "
     }
@@ -314,7 +314,7 @@
       "behavior_toggle": "Schakelen",
       "behavior_hold": "Vasthouden",
       "consume_label": "Verbruiksbeleid:",
-      "consume_label_description": "Bepaalt of het spel deze toetsaanslag ontvangt. 'Altijd' blokkeert spelinvoer, 'Interfacefocus ingeschakeld' blokkeert alleen als SPF-vensters open zijn, 'Pluginbeheerd' blokkeert via de plugin, 'Nooit' blokkeert niet.",
+      "consume_label_description": "Bepaalt of het spel deze toetsaanslag ontvangt. 'Altijd' blokkeert spelinvoer, 'Interfacefocus ingeschakeld' blokkeert alleen als znav-vensters open zijn, 'Pluginbeheerd' blokkeert via de plugin, 'Nooit' blokkeert niet.",
       "threshold_label": "Drukgrens (ms):",
       "threshold_label_description": "Hoe lang (in milliseconden) de toets ingedrukt moet worden om als een Lange Druk te tellen.",
       "close_button": "Sluiten",
@@ -1515,7 +1515,7 @@
       "vfs": "VFS"
     },
     "framework": {
-      "version": "SPF-versie:",
+      "version": "znav-versie:",
       "build_type": "Build-type:",
       "configuration": "Configuratie:",
       "loader_path": "Laderpad:"
@@ -1568,15 +1568,15 @@
     }
   },
   "welcome_window": {
-    "title": "WELKOM IN DE WERELD VAN SPF FRAMEWORK!",
+    "title": "WELKOM IN DE WERELD VAN znavPlugins!",
     "intro_title": "Hallo! Bedankt voor het kiezen van ons framework.",
-    "intro_text": "We hebben **SPF Framework** gebouwd om je ervaring in **Euro Truck Simulator 2** en **American Truck Simulator** naar een hoger niveau te tillen, en om het beheren van plugins zo eenvoudig mogelijk te maken.",
+    "intro_text": "We hebben **znavPlugins** gebouwd om je ervaring in **Euro Truck Simulator 2** en **American Truck Simulator** naar een hoger niveau te tillen, en om het beheren van plugins zo eenvoudig mogelijk te maken.",
     "section1": {
       "title": "Het menu openen",
-      "text": "Druk op elk moment op deze toets om het SPF-configuratiescherm te openen."
+      "text": "Druk op elk moment op deze toets om het znav-configuratiescherm te openen."
     },
     "section2": {
-      "title": "SPF-compatibele plugins installeren",
+      "title": "znav-compatibele plugins installeren",
       "text": "Plaats de plugin-map met de DLL in de onderstaande map en activeer hem daarna in de sectie <#FFFFFF>**Pluginbeheer**</>."
     },
     "section3": {
@@ -1596,7 +1596,7 @@
     "menu_key": "DEL",
     "open_folder": "Openen",
     "update": {
-      "title": "SPF FRAMEWORK IS BIJGEWERKT!",
+      "title": "znavPlugins IS BIJGEWERKT!",
       "text": "Bedankt dat je bij ons blijft! Bekijk wat er is veranderd sinds je vorige sessie.",
       "notes_title": "Wat is er nieuw?",
       "button": "DOORGAAN"
@@ -1627,7 +1627,7 @@
   "manual_popup": {
     "title": "FAQ",
     "q1_question": "Hoe installeer en activeer ik een plugin?",
-    "q1_answer": "Kopieer je SPF-compatibele plugin naar de map ```{}``` Zorg ervoor dat de `.dll` van de plugin in een map staat die overeenkomt met zijn naam, bijvoorbeeld `...\\MyPlugin\\MyPlugin.dll`\nHet framework zal deze plugin automatisch vinden en laden. Je hoeft hem alleen nog maar in te schakelen in het tabblad `Plugin Beheerder`.",
+    "q1_answer": "Kopieer je znav-compatibele plugin naar de map ```{}``` Zorg ervoor dat de `.dll` van de plugin in een map staat die overeenkomt met zijn naam, bijvoorbeeld `...\\MyPlugin\\MyPlugin.dll`\nHet framework zal deze plugin automatisch vinden en laden. Je hoeft hem alleen nog maar in te schakelen in het tabblad `Plugin Beheerder`.",
     "q2_question": "Hoe maak ik mijn eigen plugin?",
     "q2_answer": "Om een plugin te ontwikkelen, moet je het header-bestandspakket `SPF_-_API.h` downloaden van de sectie \"Releases\" op onze [GitHub]({}) pagina en het in je project opnemen.",
     "q3_question": "Hoe voeg ik een nieuwe vertaling toe?",
@@ -1637,7 +1637,7 @@
     "q5_question": "Waar worden de instellingen opgeslagen?",
     "q5_answer": "Framework-instellingen bevinden zich in ```{}``` Plugin-instellingen staan in hun eigen configuratiemappen, bijvoorbeeld: ```{}``` **Het wordt aanbevolen om instellingen alleen via de in-game interface te wijzigen.**",
     "q6_question": "Het framework of een plugin crasht het spel. Wat te doen?",
-    "q6_answer": " * Controleer de logbestanden in de map `\\spfAssets\\logs`.\n * Probeer plugins een voor een uit te schakelen om de bron van het probleem te vinden.\n * Als het probleem bij het framework ligt, maak dan een `issue` aan op onze [GitHub]({}), beschrijf het probleem in detail en voeg het logbestand bij."
+    "q6_answer": " * Controleer de logbestanden in de map `\\znavAssets\\logs`.\n * Probeer plugins een voor een uit te schakelen om de bron van het probleem te vinden.\n * Als het probleem bij het framework ligt, maak dan een `issue` aan op onze [GitHub]({}), beschrijf het probleem in detail en voeg het logbestand bij."
   },
   "about_popup": {
     "title": "Over Ons / Contact",
@@ -1656,11 +1656,11 @@
   "legal_popup": {
     "title": "Legale Informatie",
     "license_title": "Licentie",
-    "license_text": "Het SPF Framework wordt gedistribueerd onder de voorwaarden van de Apache 2.0 Licentie. Je kunt de volledige licentietekst bekijken op onze [GitHub]({}).",
+    "license_text": "Het znavPlugins wordt gedistribueerd onder de voorwaarden van de Apache 2.0 Licentie. Je kunt de volledige licentietekst bekijken op onze [GitHub]({}).",
     "disclaimer_title": "Vrijwaring van Aansprakelijkheid",
-    "disclaimer_text": "De SPF Framework software wordt geleverd 'as is', zonder enige expliciete of impliciete garanties. De ontwikkelaars zijn niet aansprakelijk voor enige schade aan spelbestanden, saves, configuratiebestanden, of enige andere schade die kan voortvloeien uit het gebruik van dit framework.\n\nHet framework fungeert als een platformbeheerder voor plugins die door externe auteurs zijn ontwikkeld. Wij maken deze plugins niet, beheren hun inhoud niet en hebben er geen toegang toe. Door plugins van derden te installeren en te gebruiken, aanvaard je alle risico's. **We raden ten zeerste aan om regelmatig een back-up te maken van je saves en configuratiebestanden.**",
+    "disclaimer_text": "De znavPlugins software wordt geleverd 'as is', zonder enige expliciete of impliciete garanties. De ontwikkelaars zijn niet aansprakelijk voor enige schade aan spelbestanden, saves, configuratiebestanden, of enige andere schade die kan voortvloeien uit het gebruik van dit framework.\n\nHet framework fungeert als een platformbeheerder voor plugins die door externe auteurs zijn ontwikkeld. Wij maken deze plugins niet, beheren hun inhoud niet en hebben er geen toegang toe. Door plugins van derden te installeren en te gebruiken, aanvaard je alle risico's. **We raden ten zeerste aan om regelmatig een back-up te maken van je saves en configuratiebestanden.**",
     "fair_play_title": "Fair Play Beleid",
-    "fair_play_text": "We keuren elk gebruik van de tools die ons framework biedt om een oneerlijk voordeel te behalen ten opzichte van andere spelers ten strengste af. Het doel van het SPF Framework is uitsluitend om je singleplayer-game-ervaring te verbeteren en uit te breiden.",
+    "fair_play_text": "We keuren elk gebruik van de tools die ons framework biedt om een oneerlijk voordeel te behalen ten opzichte van andere spelers ten strengste af. Het doel van het znavPlugins is uitsluitend om je singleplayer-game-ervaring te verbeteren en uit te breiden.",
     "contact_title": "Contact",
     "contact_text": "Als je vragen, suggesties of klachten hebt, neem dan contact met ons op via [e-mail]({})."
   },

@@ -598,7 +598,7 @@ std::future<ApiResult<GithubReleaseInfo>> ApiService::FetchGithubLatestReleaseAs
       // GitHub API for latest tags (more reliable for non-release versions)
       std::string url = fmt::format("https://api.github.com/repos/{}/{}/tags?per_page=1", owner, repo);
 
-      cpr::Response r = cpr::Get(cpr::Url{url}, cpr::Header{{"Accept", "application/vnd.github.v3+json"}, {"User-Agent", "SPF-Framework-Updater"}}, cpr::Timeout{10000}, cpr::ConnectTimeout{5000});
+      cpr::Response r = cpr::Get(cpr::Url{url}, cpr::Header{{"Accept", "application/vnd.github.v3+json"}, {"User-Agent", "znavPlugins-Updater"}}, cpr::Timeout{10000}, cpr::ConnectTimeout{5000});
 
       if (r.error.code != cpr::ErrorCode::OK) {
         logger->Error("GitHub API Network Error: {} (Repo: {}/{})", r.error.message, owner, repo);

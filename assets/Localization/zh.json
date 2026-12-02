@@ -17,7 +17,7 @@
     "ko": "韩语    [한국어]"
   },
   "main_window": {
-    "title": "主窗口 - SPF Framework",
+    "title": "主窗口 - znavPlugins",
     "patrons_button_tooltip": "我的赞助人",
     "update_button_tooltip": "检查更新",
     "connect_disabled_tooltip": "请在配置文件中启用 'connect'。",
@@ -105,7 +105,7 @@
       "version": "版本："
     },
     "status": {
-      "incompatible": "所需的 SPF 框架版本",
+      "incompatible": "所需的 znav 框架版本",
       "virt_input_restart_required": "虚拟输入需要重启",
       "update_available": "新版本 {} 已可用，详情："
     }
@@ -314,7 +314,7 @@
       "behavior_toggle": "切换",
       "behavior_hold": "按住",
       "consume_label": "消耗策略：",
-      "consume_label_description": "确定游戏是否将接收此按键。'总是'阻止游戏输入，'界面聚焦启用'仅在 SPF 窗口打开时阻止，'由插件管理'由插件阻止，'从不'不阻止。",
+      "consume_label_description": "确定游戏是否将接收此按键。'总是'阻止游戏输入，'界面聚焦启用'仅在 znav 窗口打开时阻止，'由插件管理'由插件阻止，'从不'不阻止。",
       "threshold_label": "按压阈值 (毫秒)：",
       "threshold_label_description": "按键必须按住多久（以毫秒为单位）才算作长按。",
       "close_button": "关闭",
@@ -1515,7 +1515,7 @@
       "vfs": "VFS"
     },
     "framework": {
-      "version": "SPF 版本:",
+      "version": "znav 版本:",
       "build_type": "构建类型:",
       "configuration": "配置:",
       "loader_path": "加载器路径:"
@@ -1568,15 +1568,15 @@
     }
   },
   "welcome_window": {
-    "title": "欢迎来到 SPF FRAMEWORK 的世界！",
+    "title": "欢迎来到 znavPlugins 的世界！",
     "intro_title": "你好！感谢您选择我们的框架。",
-    "intro_text": "我们打造 **SPF Framework**，旨在进一步提升您在 **Euro Truck Simulator 2** 和 **American Truck Simulator** 中的游戏体验，并让插件管理尽可能简单。",
+    "intro_text": "我们打造 **znavPlugins**，旨在进一步提升您在 **Euro Truck Simulator 2** 和 **American Truck Simulator** 中的游戏体验，并让插件管理尽可能简单。",
     "section1": {
       "title": "打开菜单",
-      "text": "随时按下此键即可打开 SPF 控制面板。"
+      "text": "随时按下此键即可打开 znav 控制面板。"
     },
     "section2": {
-      "title": "安装 SPF 兼容插件",
+      "title": "安装 znav 兼容插件",
       "text": "将包含 DLL 的插件文件夹放入下方的文件夹，然后在 <#FFFFFF>**插件管理器**</> 部分激活它。"
     },
     "section3": {
@@ -1596,7 +1596,7 @@
     "menu_key": "DELETE",
     "open_folder": "打开",
     "update": {
-      "title": "SPF FRAMEWORK 已是最新版本！",
+      "title": "znavPlugins 已是最新版本！",
       "text": "感谢您一直以来的支持！看看自上次使用以来有哪些变化。",
       "notes_title": "新功能",
       "button": "继续"
@@ -1627,7 +1627,7 @@
   "manual_popup": {
     "title": "常见问题",
     "q1_question": "如何安装和激活插件？",
-    "q1_answer": "将您的 SPF 兼容插件复制到目录 ```{}```。确保插件的 `.dll` 位于与其名称匹配的目录中， 例如 `...\\MyPlugin\\MyPlugin.dll`\n框架将自动找到并加载此插件。您只需在“插件管理器”选项卡中启用它。",
+    "q1_answer": "将您的 znav 兼容插件复制到目录 ```{}```。确保插件的 `.dll` 位于与其名称匹配的目录中， 例如 `...\\MyPlugin\\MyPlugin.dll`\n框架将自动找到并加载此插件。您只需在“插件管理器”选项卡中启用它。",
     "q2_question": "如何创建自己的插件？",
     "q2_answer": "要开发插件，您需要从我们 [GitHub]({}) 页面的“Releases”部分下载头文件包 `SPF_-_API.h` 并将其包含在您的项目中。",
     "q3_question": "如何添加新的翻译？",
@@ -1637,7 +1637,7 @@
     "q5_question": "设置存储在哪里？",
     "q5_answer": "框架设置位于 ```{}```。插件设置位于其自己的配置文件夹中，例如： ```{}```。**建议仅通过游戏内界面更改设置。**",
     "q6_question": "框架或插件导致游戏崩溃。怎么办？",
-    "q6_answer": " * 检查 `\\spfAssets\\logs` 文件夹中的日志文件。\n * 尝试逐个禁用插件以找出问题根源。\n * 如果是框架问题，请在我们的 [GitHub]({}) 上创建一个 `issue`，详细描述问题并附上日志文件。"
+    "q6_answer": " * 检查 `\\znavAssets\\logs` 文件夹中的日志文件。\n * 尝试逐个禁用插件以找出问题根源。\n * 如果是框架问题，请在我们的 [GitHub]({}) 上创建一个 `issue`，详细描述问题并附上日志文件。"
   },
   "about_popup": {
     "title": "关于我们 / 联系方式",
@@ -1656,11 +1656,11 @@
   "legal_popup": {
     "title": "法律信息",
     "license_title": "许可",
-    "license_text": "SPF 框架根据 Apache 2.0 许可证分发。您可以在我们的 [GitHub]({}) 上查看完整的许可证文本。",
+    "license_text": "znav 框架根据 Apache 2.0 许可证分发。您可以在我们的 [GitHub]({}) 上查看完整的许可证文本。",
     "disclaimer_title": "免责声明",
-    "disclaimer_text": "SPF 框架软件“按原样”提供，不附带任何明示或暗示的保证。开发人员对因使用此框架而可能对游戏文件、存档、配置文件或任何其他损害不承担任何责任。\n\n框架充当第三方作者开发的插件的平台管理器。我们不创建这些插件，不控制其内容，也无法访问它们。安装和使用第三方插件，您将承担所有风险。**我们强烈建议定期备份您的存档和配置文件。**",
+    "disclaimer_text": "znav 框架软件“按原样”提供，不附带任何明示或暗示的保证。开发人员对因使用此框架而可能对游戏文件、存档、配置文件或任何其他损害不承担任何责任。\n\n框架充当第三方作者开发的插件的平台管理器。我们不创建这些插件，不控制其内容，也无法访问它们。安装和使用第三方插件，您将承担所有风险。**我们强烈建议定期备份您的存档和配置文件。**",
     "fair_play_title": "公平游戏政策",
-    "fair_play_text": "我们严厉谴责任何利用我们框架提供的工具获取相对于其他玩家的不公平优势的行为。SPF 框架的唯一目的是增强和扩展您的单人游戏体验。",
+    "fair_play_text": "我们严厉谴责任何利用我们框架提供的工具获取相对于其他玩家的不公平优势的行为。znav 框架的唯一目的是增强和扩展您的单人游戏体验。",
     "contact_title": "联系方式",
     "contact_text": "如果您有任何问题、建议或投诉，请通过 [电子邮件]({}) 联系我们。"
   },
