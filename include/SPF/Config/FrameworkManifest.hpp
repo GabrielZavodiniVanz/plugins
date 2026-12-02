@@ -23,19 +23,19 @@ inline const ManifestData& GetFrameworkManifestData() {
       // .info
       .info =
         {
-          .name = PROJECT_NAME,
+          .name = "znavPlugins",
           .version = PROJECT_VERSION,
-          .author = PROJECT_AUTHOR,
+          .author = "znavPlugins",
           .descriptionKey = "description.detailed",  // key in the translation file
           .descriptionLiteral = "",                  // if there is no translation, you can write a description here
-          .email = "mailto:spf.framework@gmail.com",
-          .discordUrl = "https://discord.gg/kadd8AQuMt",
+          .email = "",
+          .discordUrl = "",
           .steamProfileUrl = "",
-          .githubUrl = "https://github.com/TrackAndTruckDevs/SPF-Framework",
-          .youtubeUrl = "https://www.youtube.com/@TrackAndTruck",
+          .githubUrl = "https://github.com/GabrielZavodiniVanz/plugins",
+          .youtubeUrl = "",
           .scsForumUrl = "",
-          .patreonUrl = "https://www.patreon.com/TrackAndTruckDevs",
-          .websiteUrl = "https://trucksimhub.top",
+          .patreonUrl = "",
+          .websiteUrl = "",
 
         },
       // .configPolicy

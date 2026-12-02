@@ -5,7 +5,6 @@
 #include "SPF/Renderer/Renderer.hpp"
 #include "SPF/System/PathManager.hpp"
 #include "SPF/UI/Icons.hpp"
-#include "SPF/UI/Resources/spf_logo.hpp"
 #include "SPF/UI/UIElements.hpp"
 #include "SPF/UI/UIManager.hpp"
 #include "SPF/UI/UIStyle.hpp"
@@ -292,13 +291,7 @@ void WelcomeWindow::UpdateLocalization() {
 }
 
 void WelcomeWindow::InitializeResources() {
-  if (m_resourcesInitialized) return;
-
-  auto renderer = UIManager::GetInstance().GetRenderer();
-  if (renderer) {
-    m_logoTexture = renderer->CreateTextureFromMemory(Resources::spf_logo_data, Resources::spf_logo_size);
-    m_resourcesInitialized = true;
-  }
+  m_resourcesInitialized = true;
 }
 
 void WelcomeWindow::Render() {
@@ -358,12 +351,8 @@ void WelcomeWindow::RenderStackedLayout() {
   const float topY = std::floor(std::max(Scaled(kMinMargin), (screenSize.y - m_lastLayoutHeight) * 0.5f));
   ImGui::SetCursorPosY(topY);
 
-  // 1. Logo
-  if (m_logoTexture) {
-    const float aspect = (float)m_logoTexture->GetHeight() / (float)m_logoTexture->GetWidth();
-    ImGui::SetCursorPosX(std::floor(centerX - Scaled(kLogoWidth) * 0.5f));
-    ImGui::Image(m_logoTexture->GetHandle(), ImVec2(Scaled(kLogoWidth), Scaled(kLogoWidth) * aspect));
-  }
+  // 1. znavPlugins iOS Brand Header
+  Typography::Text(TextStyle::H1().Font("h1_large_bold").Color(Colors::IOS_BLUE).Align(TextAlign::Center), "znavPlugins");
 
   // 2. Title
   ImGui::SetCursorPosY(ImGui::GetCursorPosY() + Scaled(kTitleTopOffset));
@@ -417,10 +406,7 @@ void WelcomeWindow::RenderTwoColumnLayout() {
   ImGui::SetCursorPos(ImVec2(leftX, topY + std::floor(std::max(0.0f, rowHeight - m_leftColumnHeight) * 0.5f)));
   ImGui::BeginGroup();
   {
-    if (m_logoTexture) {
-      const float aspect = (float)m_logoTexture->GetHeight() / (float)m_logoTexture->GetWidth();
-      ImGui::Image(m_logoTexture->GetHandle(), ImVec2(Scaled(kLogoWidth), Scaled(kLogoWidth) * aspect));
-    }
+    Typography::Text(TextStyle::H1().Font("h1_large_bold").Color(Colors::IOS_BLUE), "znavPlugins");
 
     ImGui::SetCursorPosY(ImGui::GetCursorPosY() + Scaled(kLeftTitleTopOffset));
     ImGui::PushTextWrapPos(leftX + Scaled(kLeftColumnWidth));

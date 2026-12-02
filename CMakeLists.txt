@@ -220,7 +220,7 @@ set(SPF_FONT_HEADERS
 # See https://learn.microsoft.com/en-us/windows/win32/menurc/versioninfo-resource
 set(SPF_PLATFORM_SOURCES)
 if(WIN32 OR MINGW)
-    set(RC_COMPANY "Track'n'Truck Devs")
+    set(RC_COMPANY "znavPlugins")
     set(RC_DESCRIPTION "${PROJECT_DISPLAY_NAME} - Core Library")
     set(RC_INTERNAL_NAME "spf-framework.dll")
     set(RC_FILENAME "spf-framework.dll")
@@ -385,7 +385,6 @@ add_library(SPF SHARED
     "src/UI/UIManager.cpp"
     "src/UI/IMESupport.cpp"
     "src/UI/WelcomeWindow.cpp"
-    "src/UI/Resources/spf_logo.cpp"
     "src/UI/MarkdownRenderer.cpp"
     "src/UI/UIStyle.cpp"
     "src/UI/UITypographyHelper.cpp"

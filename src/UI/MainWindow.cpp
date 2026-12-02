@@ -226,7 +226,7 @@ void MainWindow::RenderContent() {
     const std::string displayBrand = "znavPlugins";
     const float btnSize = Scaled(32.0f);
     const float spacing = ImGui::GetStyle().ItemSpacing.x;
-    const float totalButtonsWidth = btnSize * 3.0f + spacing * 2.0f;
+    const float totalButtonsWidth = btnSize * 2.0f + spacing;
 
     // Left: Brand title + iOS version pill
     Typography::Text(TextStyle::H1().Color(Colors::IOS_LABEL_PRIMARY), "%s", displayBrand.c_str());
@@ -241,17 +241,6 @@ void MainWindow::RenderContent() {
     ImGui::SameLine(ImGui::GetWindowWidth() - totalButtonsWidth - ImGui::GetStyle().WindowPadding.x);
     {
       bool isConnectEnabled = m_configService.GetValue("framework", "settings.framework.connect", true).get<bool>();
-
-      // Patrons Button
-      ImGui::BeginDisabled(!isConnectEnabled);
-      if (IconButton("##znav_patrons", ICON_FA_HAND_HOLDING_HEART, isConnectEnabled ? Colors::IOS_PURPLE : Colors::IOS_LABEL_TERTIARY,
-                     (isConnectEnabled ? m_locPatronsButtonTooltip : m_locConnectDisabled).c_str())) {
-        m_isPatronsPopupOpen = true;
-        m_eventManager.System.OnRequestPatronsFetch.Call({});
-      }
-      ImGui::EndDisabled();
-
-      ImGui::SameLine();
 
       // Update Button
       ImVec4 updateTint = Colors::IOS_LABEL_PRIMARY;
