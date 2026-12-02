@@ -1,4 +1,4 @@
-name: Build znavPlugins (Windows x64 + Setup EXE)
+name: Build znavPlugins (Windows x64 + znavCabine + Setup EXE)
 
 on:
   push:
@@ -17,7 +17,7 @@ jobs:
 
     - name: Prepare staging folder
       shell: pwsh
-      run: New-Item -ItemType Directory -Path "${{ github.workspace }}/dist/plugins" -Force | Out-Null
+      run: New-Item -ItemType Directory -Path "${{ github.workspace }}/dist/plugins/znavPlugins/znavCabine" -Force | Out-Null
 
     - name: Configure CMake
       run: >
@@ -26,8 +26,14 @@ jobs:
         -DCMAKE_BUILD_TYPE=Release
         -DINSTALLER_STAGE_DIR="${{ github.workspace }}/dist/plugins"
 
-    - name: Build znavPlugins (Release)
-      run: cmake --build "${{ github.workspace }}/build" --config Release --target SPF --parallel
+    - name: Build znav-framework & znavCabine (Release)
+      run: cmake --build "${{ github.workspace }}/build" --config Release --target SPF znavCabine --parallel
+
+    - name: Stage znavCabine DLL
+      shell: pwsh
+      run: |
+        Copy-Item "${{ github.workspace }}/build/plugins/znavCabine/Release/znavCabine.dll" "${{ github.workspace }}/dist/plugins/znavPlugins/znavCabine/" -Force
+        Get-ChildItem -Path "${{ github.workspace }}/dist/plugins" -Recurse | Select-Object FullName, Length
 
     - name: Build Standalone znavPlugins-Setup.exe
       shell: pwsh
