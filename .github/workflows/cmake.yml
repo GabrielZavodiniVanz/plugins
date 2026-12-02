@@ -1,0 +1,41 @@
+name: Build znavPlugins (Windows x64)
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+    - name: Checkout source
+      uses: actions/checkout@v4
+
+    - name: Prepare staging folder
+      shell: pwsh
+      run: New-Item -ItemType Directory -Path "${{ github.workspace }}/dist/plugins" -Force | Out-Null
+
+    - name: Configure CMake
+      run: >
+        cmake -B "${{ github.workspace }}/build"
+        -A x64
+        -DCMAKE_BUILD_TYPE=Release
+        -DINSTALLER_STAGE_DIR="${{ github.workspace }}/dist/plugins"
+
+    - name: Build znavPlugins (Release)
+      run: cmake --build "${{ github.workspace }}/build" --config Release --target SPF --parallel
+
+    - name: Verify staged artifacts
+      shell: pwsh
+      run: Get-ChildItem -Path "${{ github.workspace }}/dist/plugins" -Recurse | Select-Object FullName, Length
+
+    - name: Upload znavPlugins Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: znavPlugins-ETS2-win_x64
+        path: ${{ github.workspace }}/dist/plugins
+        retention-days: 30

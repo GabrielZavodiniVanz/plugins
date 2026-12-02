@@ -1,0 +1,47 @@
+#pragma once
+
+#include "SPF/System/ApiService.hpp"
+
+#include <string>
+#include <vector>
+
+namespace SPF::Events {
+
+/**
+ * @brief Fired by the CommunicationManager when an update check completes (success or failure).
+ */
+struct OnUpdateCheckCompleted {
+  const System::ApiResult<SPF::System::UpdateInfo>& result;
+};
+
+/**
+ * @brief Fired by the Core to request that usage be tracked for the current session.
+ */
+struct OnRequestTrackUsage {};
+
+/**
+ * @brief Fired after the patrons list has been fetched from the API.
+ */
+struct OnPatronsFetchCompleted {
+  const System::ApiResult<std::vector<SPF::System::Patron>>& result;
+};
+
+/**
+ * @brief Fired after analytics session has been attempted.
+ */
+struct OnUsageTrackingCompleted {
+  bool success;
+};
+
+/**
+ * @brief Fired when an update for a plugin is detected via GitHub.
+ */
+struct OnPluginUpdateAvailable {
+  std::string pluginId;
+  std::string pluginName;
+  std::string currentVersion;
+  std::string latestVersion;
+  std::string downloadUrl;
+};
+
+}  // namespace SPF::Events

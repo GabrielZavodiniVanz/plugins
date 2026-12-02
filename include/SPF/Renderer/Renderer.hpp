@@ -1,0 +1,111 @@
+#pragma once
+
+#include "SPF/Logging/Logger.hpp"
+#include "SPF/Renderer/ITexture.hpp"
+#include "SPF/Renderer/RenderAPI.hpp"
+#include "SPF/Utils/Signal.hpp"
+
+#include <chrono>
+#include <cstddef>
+#include <memory>
+
+namespace SPF::Core {
+class Core;
+}  // namespace SPF::Core
+
+namespace SPF::Events {
+class EventManager;
+}  // namespace SPF::Events
+
+namespace SPF::UI {
+class UIManager;
+}  // namespace SPF::UI
+
+// Forward declarations of types from this module (Rendering)
+namespace SPF::Rendering {
+class RendererBase;
+class D3D11RendererImpl;
+class D3D12RendererImpl;
+class OpenGLRendererImpl;
+
+/**
+ * @class Renderer
+ * @brief High-level abstraction over the specific render API implementation.
+ *
+ * This class determines which graphics API the game is using, creates the
+ * corresponding implementation (e.g., D3D11RendererImpl), and delegates
+ * all rendering work to it. It serves as the bridge between low-level
+ * rendering events and the high-level Core logic.
+ */
+class Renderer {
+ public:
+  /**
+   * @brief Constructs the Renderer.
+   * @param core The main Core instance.
+   * @param eventManager The main EventManager instance.
+   */
+  Renderer(Core::Core& core, Events::EventManager& eventManager, UI::UIManager& uiManager);
+  ~Renderer();
+
+  Renderer(const Renderer&) = delete;
+  Renderer& operator=(const Renderer&) = delete;
+
+  /**
+   * @brief Initializes the renderer by creating and initializing the specific implementation
+   *        based on the detected API.
+   */
+  void Init();
+
+  /**
+   * @brief Gets the graphics API that was detected during construction.
+   * @return The detected RenderAPI enum value.
+   */
+  RenderAPI GetDetectedAPI() const;
+
+  /**
+   * @brief Creates a texture from a memory buffer.
+   * @param data The raw image data buffer.
+   * @param size The size of the buffer.
+   * @return A unique pointer to the created texture.
+   */
+  std::unique_ptr<ITexture> CreateTextureFromMemory(const unsigned char* data, size_t size);
+
+  /**
+   * @brief Rebuilds the font atlas in the implementation.
+   */
+  void RefreshFontAtlas();
+
+  // --- Callbacks from Implementation ---
+
+  /**
+   * @brief A callback invoked by the renderer implementation once it's fully initialized.
+   * This signals to the Core that UI-dependent components can now be initialized.
+   */
+  void OnRendererInit();
+
+  /**
+   * @brief A callback invoked by the renderer implementation each frame to perform UI-independent updates.
+   * This MUST be called BEFORE any ImGui NewFrame calls.
+   */
+  void OnRendererUpdate();
+
+  /**
+   * @brief A callback invoked by the renderer implementation each frame to perform UI rendering.
+   * This MUST be called AFTER ImGui NewFrame and BEFORE ImGui::Render().
+   */
+  void OnRendererRenderImGui();
+
+ private:
+  void OnAPIDetected(Rendering::RenderAPI api);
+
+  Core::Core& m_core;
+  UI::UIManager& m_uiManager;
+  std::unique_ptr<RendererBase> m_impl;
+  std::shared_ptr<Logging::Logger> m_logger;
+  RenderAPI m_detectedAPI = RenderAPI::Unknown;
+  std::chrono::steady_clock::time_point m_lastFrameTime;
+
+  Utils::Sink<void(Rendering::RenderAPI)> m_onAPIDetectedSink;
+};
+
+}  // namespace SPF::Rendering
